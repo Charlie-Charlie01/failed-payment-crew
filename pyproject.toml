@@ -7,6 +7,9 @@ dependencies = ["crewai>=1.15,<2", "python-dotenv"]
 [project.optional-dependencies]
 dev = ["pytest"]
 
+[project.scripts]
+investigate = "failed_payment_crew.main:main"
+
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
